@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://greatlansbarealtors.com
+
+# Sitemaps
+Sitemap: https://greatlansbarealtors.com/sitemap.xml

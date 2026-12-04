@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "properties": "Properties",
+    "contact": "Contact"
+  },
+  "hero": {
+    "subtitle": "REAL ESTATE • PROPERTY • LAND",
+    "title": "Find Your Place.",
+    "titleHighlight": "Build Your Future.",
+    "description": "Professional real estate solutions for property sales, land transactions, valuation and property management across Kenya.",
+    "viewProperties": "View Properties",
+    "contactUs": "Contact Us"
+  }
+}
